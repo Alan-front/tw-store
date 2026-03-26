@@ -335,3 +335,135 @@
 
   z-index: 15;
 }
+
+/* SEARCH PANEL */
+
+.tw-search-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 420px;
+  height: 100vh;
+  background: white;
+  z-index: 100;
+  padding: 1.5rem;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  overflow-y: auto;
+}
+
+.tw-search-panel.open {
+  transform: translateX(0);
+}
+
+.tw-search-panel-top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid #131212;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.tw-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  font-family: "Verdana", sans-serif;
+  background: transparent;
+}
+
+.tw-search-close {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: black;
+}
+
+/* SEARCH RESULTS */
+
+.tw-search-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: red;
+  margin-bottom: 1rem;
+  font-family: "Verdana", sans-serif;
+  padding-bottom: 1rem;
+  border-bottom: 0.2px solid #1d1b1b;
+}
+
+.tw-search-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 0.5px solid #1d1b1b;
+  cursor: pointer;
+}
+
+.tw-search-item:hover {
+  /* opacity: 0.6; */
+  color: red;
+}
+
+.tw-search-item img {
+  width: 60px;
+  height: 75px;
+  object-fit: cover;
+}
+
+.tw-search-item-name,
+.tw-search-item-price {
+  transition: color 0.2s ease;
+}
+
+.tw-search-item-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  font-family: "Verdana", sans-serif;
+  color: black;
+}
+
+.tw-search-item-price {
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 4px;
+  font-family: "Verdana", sans-serif;
+}
+
+.tw-search-item:hover .tw-search-item-name,
+.tw-search-item:hover .tw-search-item-price {
+  color: red;
+}
+
+/* pagination */
+
+.tw-search-pagination {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  padding: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.tw-page-btn {
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding: 4px 8px;
+  color: black;
+  font-family: "neue-haas-grotesk-display-pro-55-roman", sans-serif;
+  transition: color 0.2s ease;
+}
+
+.tw-page-btn:hover {
+  color: red;
+}
+
+.tw-page-btn.active {
+  color: red;
+  font-weight: 700;
+}
