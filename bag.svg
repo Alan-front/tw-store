@@ -1,0 +1,7 @@
+<svg width="43" height="61" viewBox="0 0 43 61" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_28_27" fill="white">
+<rect y="12.8107" width="43" height="48" rx="2"/>
+</mask>
+<rect y="12.8107" width="43" height="48" rx="2" stroke="#301A1A" stroke-width="5.4" mask="url(#path-1-inside-1_28_27)"/>
+<path d="M11 13.8154L12 9.31537C15.5 -1.18462 28 -1.6893 32 9.31537L33 14.3107" stroke="black" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

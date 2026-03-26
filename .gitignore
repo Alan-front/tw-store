@@ -1,0 +1,15 @@
+# Videos
+*.mp4
+
+# Imágenes
+*.jpg
+*.png
+
+# Fuentes
+*.otf
+*.ttf
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
