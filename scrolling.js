@@ -1,17 +1,29 @@
 let lastScroll = 0;
 const header = document.querySelector(".tw-header");
+let hasAnimated = false;
+const mainTitle = document.querySelector('.tw-main h1');
 
 window.addEventListener("scroll", () => {
   const currentScroll = window.scrollY;
 
   if (currentScroll === 0) {
-    header.classList.remove("tw-header--hidden", "tw-header--dark");
-  } else if (currentScroll > lastScroll) {
-    header.classList.add("tw-header--hidden");
-  } else {
-    header.classList.remove("tw-header--hidden");
-    header.classList.add("tw-header--dark");
+  header.classList.remove("tw-header--hidden", "tw-header--dark");
+  mainTitle.classList.remove("hidden");
+  if (hasAnimated) {
+    mainTitle.classList.add("instant");
   }
+} else if (currentScroll > lastScroll) {
+  hasAnimated = true;
+  mainTitle.classList.remove("instant");
+  mainTitle.classList.add("hidden");
+  header.classList.add("tw-header--hidden");
+} else {
+  hasAnimated = true;
+  mainTitle.classList.remove("instant");
+  mainTitle.classList.add("hidden");
+  header.classList.remove("tw-header--hidden");
+  header.classList.add("tw-header--dark");
+}
 
   lastScroll = currentScroll;
 });

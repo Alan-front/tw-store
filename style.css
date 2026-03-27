@@ -66,8 +66,21 @@
   font-weight: 900;
   color: red;
   letter-spacing: 0.05em;
+  animation: fadeInBg 4s ease 0.5s both;
+  position: relative;
+  z-index: 1;
+}
 
-  animation: fadeInBg 1s ease 0.5s both;
+.tw-main h1.hidden {
+  animation: none;
+  opacity: 0;
+  transition: opacity .5s ease;
+}
+
+.tw-main h1.instant {
+  animation: fadeInBg .2s ease 0.2s both;
+  opacity: 1;
+  transition: opacity 0s ease-in;
 }
 
 .tw-menu {
