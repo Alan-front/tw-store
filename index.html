@@ -43,6 +43,7 @@
 <div class="tw-login-backdrop"></div>
 <div class="tw-login-panel">
   <div class="tw-login-top">
+    
     <button class="tw-login-close">✕</button>
   </div>
   <div class="tw-login-body">
@@ -62,7 +63,7 @@
 
 <!-- REGISTRO -->
 <div class="tw-register-body" style="display:none;">
-  <button class="tw-register-back">← Volver</button>
+  
   <h2 class="tw-login-title">Crear cuenta</h2>
 
   <div class="tw-field-row">
@@ -76,25 +77,33 @@
     </div>
   </div>
 
-  <div class="tw-login-field">
-    <label>Género</label>
-    <select class="tw-login-select">
-      <option value="">Seleccionar</option>
-      <option value="hombre">Hombre</option>
-      <option value="mujer">Mujer</option>
-      <option value="no-decir">Tú</option>
-    </select>
+ <!-- <div class="tw-login-field">
+  <label>Género</label>
+  <div class="tw-radio-group">
+    <label class="tw-radio-item">
+      <input type="radio" name="genero" value="hombre" />
+      Hombre
+    </label>
+    <label class="tw-radio-item">
+      <input type="radio" name="genero" value="mujer" />
+      Mujer
+    </label>
+    <label class="tw-radio-item">
+      <input type="radio" name="genero" value="no-decir" />
+      Prefiero no decir
+    </label>
   </div>
+</div> -->
 
   <div class="tw-login-field">
     <label>Correo electrónico</label>
     <input type="email" placeholder="tucorreo@email.com" />
   </div>
 
-  <div class="tw-login-field">
+  <!-- <div class="tw-login-field">
     <label>Confirmar correo</label>
     <input type="email" placeholder="tucorreo@email.com" />
-  </div>
+  </div> -->
 
   <div class="tw-login-field">
     <label>Contraseña</label>
@@ -111,10 +120,10 @@
       <input type="radio" name="privacy" />
       Al crear una cuenta aceptas nuestra <a href="#">Política de privacidad</a> *
     </label>
-    <label class="tw-check-item">
+    <!-- <label class="tw-check-item">
       <input type="radio" name="updates" />
       Acepto recibir novedades y promociones.
-    </label>
+    </label> -->
     <label class="tw-check-item">
       <input type="radio" name="profiling" />
       Acepto que mis datos sean procesados para análisis de marketing.

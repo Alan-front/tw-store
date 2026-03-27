@@ -549,7 +549,28 @@
   padding: 0.75rem 0;
 }
 
-.tw-login-field label {
+.tw-radio-group {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.tw-radio-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-family: Verdana, sans-serif;
+  cursor: pointer;
+  color: black;
+}
+
+
+
+.tw-radio-item input[type="radio"] {
+  accent-color: black;
+}
+
+.tw-login-field label{
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -630,6 +651,7 @@
   color: #888;
   padding: 0;
   margin-bottom: 1.5rem;
+  margin-top: 0;
   transition: color 0.2s ease;
 }
 
