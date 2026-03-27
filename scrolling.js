@@ -147,3 +147,53 @@ searchInput.addEventListener('input', (e) => {
 });
 
 // i want to sleep u_u
+
+
+// LOGIN PANEL
+const loginBtn = document.querySelector('.tw-icons a:last-child');
+const loginPanel = document.querySelector('.tw-login-panel');
+const loginClose = document.querySelector('.tw-login-close');
+const loginBackdrop = document.querySelector('.tw-login-backdrop');
+
+loginBtn.addEventListener('click', (e) => {
+  e.preventDefault();
+  loginPanel.classList.add('open');
+  loginBackdrop.classList.add('open');
+});
+
+loginClose.addEventListener('click', () => {
+  loginPanel.classList.remove('open');
+  loginBackdrop.classList.remove('open');
+});
+
+loginBackdrop.addEventListener('click', () => {
+  loginPanel.classList.remove('open');
+  loginBackdrop.classList.remove('open');
+});
+
+// LOGIN / REGISTER SWITCH
+const loginBody = document.querySelector('.tw-login-body');
+const registerBody = document.querySelector('.tw-register-body');
+const showRegister = document.querySelector('.tw-login-register a');
+const showLogin = document.querySelector('.tw-show-login');
+const registerBack = document.querySelector('.tw-register-back');
+
+showRegister.addEventListener('click', (e) => {
+  e.preventDefault();
+  loginBody.style.display = 'none';
+  registerBody.style.display = 'flex';
+  loginPanel.scrollTop = 0;
+});
+
+showLogin.addEventListener('click', (e) => {
+  e.preventDefault();
+  registerBody.style.display = 'none';
+  loginBody.style.display = 'flex';
+  loginPanel.scrollTop = 0;
+});
+
+registerBack.addEventListener('click', () => {
+  registerBody.style.display = 'none';
+  loginBody.style.display = 'flex';
+  loginPanel.scrollTop = 0;
+});
